@@ -14,8 +14,8 @@ Work in progress
 
 ## Roadmap
 
-- [ ] Extract body pose from penalty clips
-- [ ] Identify striker and goalkeeper automatically
+- [ X ] Extract body pose from penalty clips
+- [ X ] Identify striker and goalkeeper automatically
 - [ ] Build a labeled penalty dataset
 - [ ] Analyze striker tendencies and goalkeeper reaction time
 - [ ] Generate a scouting report per a player
