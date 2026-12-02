@@ -1,7 +1,5 @@
 # 1. Ports and adapters for the pose model
 
-**Status:** accepted
-
 ## Context
 
 The analysis needs body keypoints from a pose model. Calling the model directly

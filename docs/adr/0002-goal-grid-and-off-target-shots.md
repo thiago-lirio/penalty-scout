@@ -1,7 +1,5 @@
 # 2. Shot placement as a 3x3 grid, separate from outcome
 
-**Status:** accepted
-
 ## Context
 
 Analysis needs more than left/center/right: height matters, and shots that miss

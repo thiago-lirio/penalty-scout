@@ -1,7 +1,5 @@
 # 3. Identifying the kicker and the goalkeeper by hip height
 
-**Status:** accepted
-
 ## Context
 
 A frame contains the kicker, the goalkeeper, the referee and other players. The

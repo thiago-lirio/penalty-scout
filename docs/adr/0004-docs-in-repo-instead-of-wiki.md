@@ -1,7 +1,5 @@
 # 4. Documentation lives in the repository, not in the GitHub wiki
 
-**Status:** accepted
-
 ## Context
 
 Design decisions and vocabulary need a home. GitHub offers a wiki, stored in a
