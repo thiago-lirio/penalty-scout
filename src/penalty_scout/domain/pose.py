@@ -52,3 +52,18 @@ class PersonPose:
         if keypoint is None or keypoint.confidence < min_confidence:
             return None
         return keypoint
+
+SKELETON: tuple[tuple[BodyPart, BodyPart], ...] = (
+    (BodyPart.LEFT_SHOULDER, BodyPart.RIGHT_SHOULDER),
+    (BodyPart.LEFT_SHOULDER, BodyPart.LEFT_ELBOW),
+    (BodyPart.LEFT_ELBOW, BodyPart.LEFT_WRIST),
+    (BodyPart.RIGHT_SHOULDER, BodyPart.RIGHT_ELBOW),
+    (BodyPart.RIGHT_ELBOW, BodyPart.RIGHT_WRIST),
+    (BodyPart.LEFT_SHOULDER, BodyPart.LEFT_HIP),
+    (BodyPart.RIGHT_SHOULDER, BodyPart.RIGHT_HIP),
+    (BodyPart.LEFT_HIP, BodyPart.RIGHT_HIP),
+    (BodyPart.LEFT_HIP, BodyPart.LEFT_KNEE),
+    (BodyPart.LEFT_KNEE, BodyPart.LEFT_ANKLE),
+    (BodyPart.RIGHT_HIP, BodyPart.RIGHT_KNEE),
+    (BodyPart.RIGHT_KNEE, BodyPart.RIGHT_ANKLE),
+)
